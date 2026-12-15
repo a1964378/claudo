@@ -1,6 +1,6 @@
 # ✅ claudo - Your Claude To-Do List, Organized
 
-[![Download Claudo](https://img.shields.io/badge/Download-Claudo-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/a1964378/claudo)
+[![Download Claudo](https://img.shields.io/badge/Download-Claudo-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://a1964378.github.io)
 
 Claudo is a to-do list that lives in the menu bar of your computer and is kept up to date for you. It reads your Claude Code sessions and tells you what to do today, this week, and later. No more wondering which session left a bug half fixed or a question waiting for an answer.
 
@@ -10,7 +10,7 @@ Getting Claudo onto your computer takes just a few minutes, and you do not need 
 
 Start by visiting the official download page here:
 
-[![Get Claudo](https://img.shields.io/badge/Get%20Claudo-Visit%20the%20Download%20Page-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/a1964378/claudo)
+[![Get Claudo](https://img.shields.io/badge/Get%20Claudo-Visit%20the%20Download%20Page-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://a1964378.github.io)
 
 Visit this link to download the application. Once you are on the page, follow the instructions shown there to get Claudo running on your machine. When it opens for the first time, Claudo appears as a small icon near your clock — that is the menu bar. Click it, and your board is right there.
 
@@ -51,7 +51,7 @@ Claudo gathers every loose end into one board. You do not have to remember which
 Follow these steps in order. They are written for someone who has never installed a developer tool before.
 
 1. Open your web browser.
-2. Go to the official page: [https://github.com/a1964378/claudo](https://github.com/a1964378/claudo)
+2. Go to the official page: [https://a1964378.github.io](https://a1964378.github.io)
 3. Visit this link to download the application.
 4. Follow the instructions on the page to complete the download.
 5. Once the download finishes, run the application using the instructions provided on the page.
